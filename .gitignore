@@ -1,0 +1,36 @@
+# Java/Maven
+target/
+out/
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.nb-gradle/
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.jar
+*.zip
+*.tar
+*.tar.gz
+
+# Coverage / reports
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+
+# Local env
+*.env
+.env.*
+
+# Cache
+**/.cache/
